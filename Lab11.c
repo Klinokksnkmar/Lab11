@@ -35,7 +35,7 @@ int main()
     printf("| %6d | %17.4f |\n", i, A[i]);
     }
 
-    for (i = 1; i < N1; i = +2)
+    for (i = 1; i < N1; i += 2)
     {
         A[i] = A[i] + 1.0;
     }
